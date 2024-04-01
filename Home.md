@@ -51,6 +51,31 @@ or use [Manage NuGet Packages...] in Visual Studio
 }
 ```
 
+To start, follow a minimal configuration file. Modify HOSTNAME, USERID and DATABASENAME
+
+``` json
+{
+    "Database": [
+        {
+            "Name": "MyDatabase",
+            "ConnectionString": "server=HOSTNAME;user id=USERID;password='PASSWORD';database=DATABASENAME"
+        }
+    ],
+    "Helper": [
+        {
+            "Database": "MyDatabase",
+            "OutputFilePath": "MyDataseHelper.cs"
+        }
+    ],
+    "Wrapper": [
+        {
+            "Database": "MyDatabase"
+        }
+    ]
+}
+```
+
+
 ## Getting started with command line SQLWrapper
 
 ## Links
