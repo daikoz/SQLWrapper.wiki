@@ -11,21 +11,11 @@ Overall, SQLWrapper is a handy tool for making SQL code easier to work with, sav
 ## Getting started with command line SQLWrapper
 
 ## Links
-[Official web](http://)
-[Package .NET](http://)
-[Documentation](http://)
-[text](http://)
-[text](http://)
-[text](http://)
-[text](http://)
-
-Official web:  https://www.sqlwrapper.com
-Package .NET:  https://www.nuget.org/packages/Daikoz.SQLWrapper/
-
-Documentation: https://github.com/daikoz/SQLWrapper/wiki
-Issues/Bugs:   https://github.com/daikoz/SQLWrapper/issues
-Videos:        https://www.youtube.com/@SQLWrapper
-
-Reddit:        https://www.reddit.com/r/sqlwrapper/
-Facebook:      https://www.facebook.com/sqlwrapper/
-Twitter:       https://twitter.com/sqlwrapper
+* [Official web](https://www.sqlwrapper.com)
+* [Package .NET](https://www.nuget.org/packages/Daikoz.SQLWrapper/)
+* [Documentation](https://github.com/daikoz/SQLWrapper/wiki)
+* [Issues/Bugs](https://github.com/daikoz/SQLWrapper/issues)
+* [Videos](https://www.youtube.com/@SQLWrapper)
+* [Reddit](https://www.reddit.com/r/sqlwrapper/)
+* [Facebook](https://www.facebook.com/sqlwrapper/)
+* [Twitter](https://twitter.com/sqlwrapper)
