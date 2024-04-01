@@ -11,6 +11,13 @@ Overall, SQLWrapper is a handy tool for making SQL code easier to work with, sav
 ## Getting started with command line SQLWrapper
 
 ## Links
+[Official web](http://)
+[Package .NET](http://)
+[Documentation](http://)
+[text](http://)
+[text](http://)
+[text](http://)
+[text](http://)
 
 Official web:  https://www.sqlwrapper.com
 Package .NET:  https://www.nuget.org/packages/Daikoz.SQLWrapper/
