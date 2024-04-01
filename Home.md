@@ -75,10 +75,11 @@ To start, follow a minimal configuration file. Modify HOSTNAME, USERID, PASSWORD
 }
 ```
 
-4. Build you project
-> Your database structure is cached in obj
-> A database helper if generate in file MyDataseHelper.cs
-> For each *.sql, a wrapper is generated
+4. Add your database query in files .sql in your project
+5. Build you project
+* Your database structure is cached in obj
+* A database helper if generate in file MyDataseHelper.cs
+* For each *.sql, a wrapper is generated
 
 ## Getting started with command line SQLWrapper
 
