@@ -5,3 +5,7 @@ It's important to note that SQLWrapper isn't like other tools that map objects t
 One feature is that it can look at your database's structure to check if your SQL queries are correct, and it can create an XML file listing all the data your queries need and return. Then, you can use XSLT templates to turn that XML into code in languages like C#, and more.
 
 Overall, SQLWrapper is a handy tool for making SQL code easier to work with, saving time, and helping you write better code.
+
+# Getting started with package Daikoz.SQLWrapper
+
+# Getting started with command line SQLWrapper
