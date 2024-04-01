@@ -51,7 +51,7 @@ or use [Manage NuGet Packages...] in Visual Studio
 }
 ```
 
-To start, follow a minimal configuration file. Modify HOSTNAME, USERID and DATABASENAME
+To start, follow a minimal configuration file. Modify HOSTNAME, USERID, PASSWORD and DATABASENAME
 
 ``` json
 {
@@ -75,6 +75,10 @@ To start, follow a minimal configuration file. Modify HOSTNAME, USERID and DATAB
 }
 ```
 
+4. Build you project
+> Your database structure is cached in obj
+> A database helper if generate in file MyDataseHelper.cs
+> For each *.sql, a wrapper is generated
 
 ## Getting started with command line SQLWrapper
 
