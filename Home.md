@@ -6,7 +6,50 @@ One feature is that it can look at your database's structure to check if your SQ
 
 Overall, SQLWrapper is a handy tool for making SQL code easier to work with, saving time, and helping you write better code.
 
-## Getting started with package Daikoz.SQLWrapper
+## Getting started with package NuGet Daikoz.SQLWrapper
+
+The .NET package NuGet [Daikoz.SQLWrapper](https://www.nuget.org/packages/Daikoz.SQLWrapper) integrate SQLWrapper in build process of our .NET project.
+
+1. Create your .NET project
+2. Add package NuGet Daikoz.SQLWrapper.
+
+.NET CLI:
+```
+dotnet add package Daikoz.SQLWrapper
+```
+or use [Manage NuGet Packages...] in Visual Studio
+
+3. The first build create on your project root, the configuration file **sqlwrapper.conf**
+
+``` json
+{
+    "Verbose": false,
+    "Database": [
+        {
+            "Name": "Name of this database. Should be contain only characters: a-z A-Z 0-9 _ -",
+            "ConnectionString": ".NET connection string to connect to database. If empty, use FilePath to get cached database previously generated.",
+            "FilePath": "File path of cached database. If empty, store it in obj of project"
+        }
+    ],
+    "Helper": [
+        {
+            "Database": "Name of database defined in Database section",
+            "Namespace": "Namespace in generated source. If empty, take the default namespace of project",
+            "XLST": "Provide your own XLST to generate a helper. If empty, use default XLST provided by SQLWrapper",
+            "OutputFilePath": "File path of helper"
+        }
+    ],
+    "Wrapper": [
+        {
+            "Database": "Name of database defined in Database section",
+            "Namespace": "Namespace in generated source. If empty, take the default namespace of project",
+            "XLST": "Provide your own XLST to generate the wrapper. If empty, use default XLST provided by SQLWrapper",
+            "Path": "Absolute or relative path where to search sql file pattern. If empty, use path of project",
+            "FilePattern": "SQL file to wrap. If empty, use \"*.sql\""
+        }
+    ]
+}
+```
 
 ## Getting started with command line SQLWrapper
 
